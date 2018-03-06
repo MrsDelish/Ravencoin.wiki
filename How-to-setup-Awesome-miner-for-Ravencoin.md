@@ -3,11 +3,11 @@
    * Algorithms click Add..
    * Algorithm name: x16r
 3. Add the miner(s):
-   * Managed Software, click add..
+   * Managed Software, click Add..
    * "screenshot ccminer"
    * "screenshot sgminer"
 4. Add the Coin:
-   * Coins & Profits, click add..
+   * Coins & Profits, click Add..
    * "screenshot coin"
 5. Add Template
    * Managed Templates, click Add..
